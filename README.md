@@ -9,10 +9,10 @@ A command-line tool that reads every `.txt` file in a folder and prints a report
 3. Run the script on a folder of text files:
 
 ```
-python stats.py docs
+python stats.py R_Folder
 ```
 
-The `docs` folder has sample files you can try. No packages need to be installed, since the script only uses Python's built-in libraries.
+The `R_Folder` folder has sample files you can try. No packages need to be installed, since the script only uses Python's built-in libraries.
 
 ## Example output
 
