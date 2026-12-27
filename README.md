@@ -15,14 +15,14 @@ python stats.py R_Folder
 The `R_Folder` folder has sample files you can try. No packages need to be installed, since the script only uses Python's built-in libraries.
 
 ## Example output
-
+```
 Scanned 3 files
 notes1.txt: 2 lines, 7 words
 notes2.txt: 3 lines, 11 words
 notes3.txt: 1 lines, 7 words
 Total: 25 words
 Most common words: the (4), dog (3), blah (3)
-
+```
 ## What it handles
 
 - Missing folder name: prints a usage message
